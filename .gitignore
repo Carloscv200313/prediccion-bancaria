@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+tmp/
+artifacts/logs/
+artifacts/models/
+data/source/*.zip
+data/source/*.csv
+artifacts/processed/
+artifacts/metrics/predictions_*.csv
+artifacts/metrics/split_manifest.csv
+.env
+
+# Dependencias y configuración local
+node_modules/
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Copias derivadas; las fuentes y el paquete de evidencias sí se versionan
+bigdata-bank.zip
+bigdata-bank/data/
+bigdata-bank/output/processed/
+output/Pagina_Web_Bank_Marketing.zip
+artifacts/evidence/reproduction_run/workspace/
+artifacts/evidence/reproduction_run/*_anterior.*
+artifacts/evidence/reproduction_run/capture_control

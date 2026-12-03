@@ -1,0 +1,32 @@
+Tue Dec  1 04:38:17 UTC 2026
+Docker server 29.7.2 client 29.7.2
+Docker Compose version v5.5.0
+Python 3.8.10
+openjdk version "11.0.22" 2024-01-16
+OpenJDK Runtime Environment Temurin-11.0.22+7 (build 11.0.22+7)
+OpenJDK 64-Bit Server VM Temurin-11.0.22+7 (build 11.0.22+7, mixed mode, sharing)
+Hadoop 3.2.1
+Source code repository https://gitbox.apache.org/repos/asf/hadoop.git -r b3cbbb467e22ea829b3808f4b7b01d07e0bf3842
+Compiled by rohithsharmaks on 2019-09-10T15:56Z
+Compiled with protoc 2.5.0
+From source with checksum 776eaf9eee9c0ffc370bcbc1888737
+This command was run using /opt/hadoop-3.2.1/share/hadoop/common/hadoop-common-3.2.1.jar
+contourpy==1.1.1
+cycler==0.12.1
+fonttools==4.57.0
+importlib-resources==6.4.5
+kiwisolver==1.4.7
+matplotlib==3.7.5
+numpy==1.24.4
+packaging==24.2
+pandas==2.0.3
+pillow==10.4.0
+pyarrow==12.0.1
+pyparsing==3.1.4
+python-dateutil==2.9.0.post0
+pytz==2024.2
+six==1.17.0
+tzdata==2024.2
+zipp==3.20.2
+Spark built image sha256:6a939c6058459cfe077ba0289a0237ec0ac14fe47a76ae25586d2abfbf8bae60
+Linux 7.0.0-44-generic x86_64 GNU/Linux

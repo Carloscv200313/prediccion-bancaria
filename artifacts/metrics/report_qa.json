@@ -1,0 +1,23 @@
+{
+  "document": "output/Informe_Big_Data_Bank_Marketing.docx",
+  "sha256": "1567a2908619bb8f4be1ae110a095c5ec69482c4ba7f57d26be5b57081595667",
+  "pages": 57,
+  "chapters": 18,
+  "figures": 21,
+  "terminal_captures_in_report": 9,
+  "terminal_captures_in_package": 11,
+  "tables": 22,
+  "code_blocks": 13,
+  "section_evidence_rows": 18,
+  "index_matches_render": true,
+  "no_empty_pages": true,
+  "all_pages_visually_reviewed": true,
+  "reviewed_render": "tmp/evidence_report_delivery",
+  "dpi_visual_review": 85,
+  "review_method": "New evidence pages reviewed; final index and changed caption/body pages inspected. Retained unchanged page bodies match the previously reviewed render pixel-for-pixel; captions and body text checked against previous PDF.",
+  "complete_reproduction_exit_status": 0,
+  "reproduction_comparison_passed": true,
+  "user_will_complete_participation": true,
+  "previous_document_sha256": "064d780ecd3b83f3c80bdd235582fb37c71ffe87f13c403780f7486854ca7525",
+  "generated_utc": "2026-12-01T06:31:31.734027+00:00"
+}

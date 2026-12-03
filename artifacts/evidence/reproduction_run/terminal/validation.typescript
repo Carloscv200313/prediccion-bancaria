@@ -1,0 +1,27 @@
+Script started on 2026-12-01 01:06:00-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/validation.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="33"]
++ date -u
+Tue Dec  1 06:06:00 UTC 2026
++ python3 scripts/verify_results.py
+{
+  "checks": {
+    "Conteos reconciliados": true,
+    "Original oficial intacto": true,
+    "Original recibido intacto": true,
+    "Sin perfiles cruzados train test": true,
+    "Sin perfiles cruzados entre folds": true,
+    "Doce ajustes de validación": true,
+    "Ganador por validación": true,
+    "Recarga de ambos pipelines": true,
+    "Sin target duration ni campaign": true,
+    "Predicciones y matrices consistentes": true,
+    "Identificadores únicos por modelo": true,
+    "Areas ROC y PR recalculadas": true
+  },
+  "all_passed": true,
+  "scope": "Main experiment; arithmetic independent of MLlib, no sklearn model fitting."
+}
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:06:01-05:00 [COMMAND_EXIT_CODE="0"]

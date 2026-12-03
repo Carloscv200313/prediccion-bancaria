@@ -1,0 +1,133 @@
+{
+  "explicit_page_sections": 44,
+  "contents": [
+    [
+      "1 Introducción",
+      4
+    ],
+    [
+      "2 Planteamiento del problema",
+      5
+    ],
+    [
+      "3 Estado del arte",
+      6
+    ],
+    [
+      "4 Descripción de datos",
+      7
+    ],
+    [
+      "5 Arquitectura Big Data",
+      11
+    ],
+    [
+      "6 Modelo conceptual",
+      14
+    ],
+    [
+      "7 Modelo lógico",
+      16
+    ],
+    [
+      "8 Modelo físico",
+      18
+    ],
+    [
+      "9 ETL",
+      20
+    ],
+    [
+      "10 EDA",
+      22
+    ],
+    [
+      "11 Construcción de modelos",
+      24
+    ],
+    [
+      "12 Ajuste de hiperparámetros",
+      26
+    ],
+    [
+      "13 Validación",
+      28
+    ],
+    [
+      "14 Comparación de modelos",
+      31
+    ],
+    [
+      "15 Resultados",
+      32
+    ],
+    [
+      "16 Discusión",
+      34
+    ],
+    [
+      "17 Conclusiones",
+      36
+    ],
+    [
+      "18 Trabajo a futuro",
+      37
+    ],
+    [
+      "Referencias",
+      38
+    ],
+    [
+      "Anexo A Reproducción y archivos de evidencia",
+      40
+    ],
+    [
+      "Anexo B Evidencia de ejecución y controles",
+      41
+    ],
+    [
+      "Anexo C Reproducción completa y capturas",
+      42
+    ],
+    [
+      "Anexo D Correspondencia de apartados y evidencias",
+      43
+    ],
+    [
+      "Participación del equipo",
+      44
+    ]
+  ],
+  "figures": 21,
+  "tables": 22,
+  "code_blocks": 13,
+  "actual_pages": 57,
+  "contents_verified": {
+    "1 Introducción": 4,
+    "2 Planteamiento del problema": 5,
+    "3 Estado del arte": 7,
+    "4 Descripción de datos": 9,
+    "5 Arquitectura Big Data": 13,
+    "6 Modelo conceptual": 16,
+    "7 Modelo lógico": 18,
+    "8 Modelo físico": 20,
+    "9 ETL": 22,
+    "10 EDA": 25,
+    "11 Construcción de modelos": 31,
+    "12 Ajuste de hiperparámetros": 34,
+    "13 Validación": 37,
+    "14 Comparación de modelos": 41,
+    "15 Resultados": 42,
+    "16 Discusión": 46,
+    "17 Conclusiones": 48,
+    "18 Trabajo a futuro": 49,
+    "Referencias": 50,
+    "Anexo A Reproducción y archivos de evidencia": 52,
+    "Anexo B Evidencia de ejecución y controles": 53,
+    "Anexo C Reproducción completa y capturas": 54,
+    "Anexo D Correspondencia de apartados y evidencias": 55,
+    "Participación del equipo": 57
+  },
+  "terminal_captures": 9,
+  "section_evidence_rows": 18
+}

@@ -1,0 +1,16 @@
+Script started on 2026-12-01 01:06:01-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/test.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="25"]
++ date -u
+Tue Dec  1 06:06:01 UTC 2026
++ python3 scripts/show_evidence.py test
+Consulta UTC: 2026-12-01T06:06:01.508353+00:00
+Modelo Operacion       TP   FP   FN   TN   Precision Recall    F1     PR-AUC
+LR       default        179   94  713 7329 0.6557 0.2007 0.3073 0.4273
+LR       validation_f1  499  683  393 6740 0.4222 0.5594 0.4812 0.4273
+RF       default        172   63  720 7360 0.7319 0.1928 0.3052 0.4491
+RF       validation_f1  475  593  417 6830 0.4448 0.5325 0.4847 0.4491
+AlwaysNo baseline         0    0  892 7423 0.0000 0.0000 0.0000 0.1073
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:06:02-05:00 [COMMAND_EXIT_CODE="0"]

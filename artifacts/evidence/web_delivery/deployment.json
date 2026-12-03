@@ -1,0 +1,17 @@
+{
+  "id": "appgdep_6b10b633f08c819190ce545ef4dcca76",
+  "project_id": "appgprj_6b10b1715d948191bbc513ced56f8c29",
+  "title": "Bank Marketing · Informe interactivo",
+  "version_id": "appgprj_6b10b1715d948191bbc513ced56f8c29~appgver_3a11e70dbdc08191ad117f81b021589c",
+  "type": "publish",
+  "status": "succeeded",
+  "url": "https://bank-marketing-informe-interactivo.jauntydish5.chatgpt.site",
+  "has_mcp": false,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": "release---6b10b633f08c819190ce545ef4dcca76",
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-12-03T00:22:27.896886+00:00",
+  "commit_sha": "680a6d6a0a32e93e285fcd4c5f2ac5e4b5c77d5a",
+  "audience": "owner-private"
+}

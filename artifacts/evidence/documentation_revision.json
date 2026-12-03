@@ -1,0 +1,11 @@
+{
+  "scope": "Evidence revision with complete independent reproduction and actual terminal screenshots.",
+  "document_sha256": "1567a2908619bb8f4be1ae110a095c5ec69482c4ba7f57d26be5b57081595667",
+  "pages": 57,
+  "files": {
+    "scripts/build_report.py": "e02845b1b710d1933a029e94190206eeb6e667804b0429b6802a3163157989ce",
+    "scripts/evidence_sections.py": "64b7e1ae3c48467e586566a8ede80290eb856cf3102abeaec51ddf167436f336",
+    "docs/report_page_map.json": "7500afb69bf76027275c7ba4d379884a4e8ab4462fd0ae62f926fff97c7fca9c"
+  },
+  "reproduction": "artifacts/evidence/reproduction_run/comparison.json"
+}

@@ -1,0 +1,53 @@
+type,number,caption,asset,source
+table,2,Identificación del archivo de trabajo,,artifacts/metrics/source_manifest.json
+table,3,Diccionario de la variante adicional completa,,data/source/bank-additional-names.txt
+code,1,Consulta reproducible de la fuente y los hashes,,scripts/show_evidence.py; modo source
+figure,1,Captura real de terminal con procedencia y hashes de los archivos de entrada,artifacts/evidence/reproduction_run/screenshots/source.png,artifacts/evidence/reproduction_run/screenshots/source.png; terminal/source.typescript
+figure,2,Flujo batch implementado en Docker con almacenamiento HDFS y procesamiento Spark,artifacts/figures/arquitectura.png,compose.yaml; src/etl_eda.py; src/train.py
+table,4,Servicios de la configuración ejecutada,,compose.yaml; scripts/run_pipeline.sh
+code,2,Inspección de servicios y almacenamiento durante la reproducción,,scripts/capture_evidence.sh; entorno COMPOSE_PROJECT_NAME=ta-bank-proof
+figure,3,Captura real de servicios Docker y comprobación de HDFS en la reproducción,artifacts/evidence/reproduction_run/screenshots/infra_compact.png,artifacts/evidence/reproduction_run/screenshots/infra_compact.png; terminal/infra_compact.typescript
+figure,4,Conceptos observados alrededor del registro de contacto,artifacts/figures/conceptual.png,data/source/bank-additional-names.txt; src/common.py
+code,3,Representación declarativa del modelo conceptual,,docs/models/conceptual.mmd; correspondencia con figura 4
+table,5,Campos derivados y controles del esquema lógico,,src/etl_eda.py; artifacts/metrics/schema.json
+code,4,Esquema de lectura y conversión al esquema lógico,,src/etl_eda.py; RAW_NUM definido en src/common.py
+table,6,Organización física de almacenamiento,,src/common.py; artifacts/evidence/hdfs_files.txt
+code,5,Rutas y escritura de las capas físicas,,src/common.py y src/etl_eda.py; extractos con saltos de línea
+code,6,Montajes del driver y volúmenes persistentes,,compose.yaml; extracto del servicio spark-client y volúmenes globales
+code,7,Comprobación del almacenamiento implementado,,scripts/capture_evidence.sh; comandos mostrados en varias líneas
+table,7,Reconciliación de registros y separación,,artifacts/metrics/quality_report.json
+code,8,Extracto del control de nulos y conversiones numéricas,,src/etl_eda.py; las reglas categóricas y de rango están en el mismo archivo
+figure,5,Captura real del reporte ETL y su marca de finalización,artifacts/evidence/reproduction_run/screenshots/etl.png,artifacts/evidence/reproduction_run/screenshots/etl.png; terminal/etl.typescript
+figure,6,Conteos y proporciones de la variable objetivo en el conjunto completo,artifacts/figures/balance.png,artifacts/tables/class_balance.csv
+table,8,Valores categóricos desconocidos conservados,,artifacts/tables/unknown.csv
+figure,7,"Histogramas de edad, contactos, duración e historia previa sin recortes",artifacts/figures/distribuciones.png,artifacts/tables/histograms.csv
+table,9,Resumen numérico de los campos representados,,artifacts/tables/descriptives.csv
+figure,8,Cajas por clase con cuartiles y bigotes en los extremos observados,artifacts/figures/cajas_clase.png,artifacts/tables/box_quantiles.csv
+figure,9,Proporción de suscripción por ocupación con denominador de cada grupo,artifacts/figures/tasas_job.png,artifacts/tables/category_rates.csv
+figure,10,Correlaciones de Pearson entre variables numéricas originales,artifacts/figures/correlacion.png,artifacts/tables/correlations.csv
+code,9,Agregaciones Spark utilizadas para conteos y tasas,,src/etl_eda.py; extracto de operaciones antes de collect y exportación
+figure,11,Captura real del cierre del programa de figuras y sus tablas fuente,artifacts/evidence/reproduction_run/screenshots/eda.png,artifacts/evidence/reproduction_run/screenshots/eda.png; terminal/eda.typescript
+table,10,Contrato común de modelado,,config/experiment.json; artifacts/metrics/features.json
+code,10,Construcción del vector y estimador Random Forest,,src/train.py; extractos de la función pipeline
+figure,12,Captura real de la recarga de pipelines y las rutas de modelos en HDFS,artifacts/evidence/reproduction_run/screenshots/models.png,artifacts/evidence/reproduction_run/screenshots/models.png; terminal/models.typescript
+table,11,Comparación de configuraciones mediante validación,,artifacts/metrics/cv_results.csv
+figure,13,PR-AUC promedio de cada configuración y dispersión entre folds,artifacts/figures/validacion_cv.png,artifacts/metrics/cv_results.csv
+figure,14,F1 positivo según umbral calculado con predicciones fuera de fold,artifacts/figures/umbrales.png,artifacts/metrics/threshold_validation.csv
+table,12,Decisiones fijadas antes de la prueba,,artifacts/metrics/selection_frozen.json
+code,11,Extracto de ajuste y evaluación dentro de cada fold,,src/train.py; bucle de validación por candidato
+figure,15,Captura real de los doce folds y los parámetros seleccionados,artifacts/evidence/reproduction_run/screenshots/cv.png,artifacts/evidence/reproduction_run/screenshots/cv.png; terminal/cv.typescript
+table,13,Distribución real de la separación por grupos,,artifacts/metrics/split_summary.csv
+table,14,Composición de los folds de entrenamiento,,artifacts/metrics/fold_summary.csv
+table,15,Evaluación temporal de sensibilidad con configuración fija,,artifacts/metrics/temporal_sensitivity.json
+code,12,Ejecución del verificador sobre los artefactos generados,,scripts/verify_results.py; se ejecuta dentro del workspace de reproducción
+figure,16,Captura real del verificador y sus doce controles superados,artifacts/evidence/reproduction_run/screenshots/validation.png,artifacts/evidence/reproduction_run/screenshots/validation.png; terminal/validation.typescript
+table,16,Comparación final con umbral elegido en validación,,artifacts/metrics/test_metrics.csv
+table,17,Indicadores complementarios y efecto del umbral,,artifacts/metrics/test_metrics.csv
+figure,17,Curvas ROC y PR calculadas con scores continuos sobre el test reservado,artifacts/figures/curvas_test.png,artifacts/metrics/test_curves.csv; test_metrics.csv
+figure,18,Matrices de confusión con umbrales fijados fuera del test,artifacts/figures/confusion.png,artifacts/metrics/test_metrics.csv
+figure,19,Coeficientes logísticos con signo e importancias de Random Forest,artifacts/figures/interpretacion.png,artifacts/metrics/interpretation.csv
+code,13,Consulta de las métricas de prueba guardadas por el pipeline,,scripts/show_evidence.py; modo test; lectura de test_metrics.csv
+figure,20,Captura real de las matrices y métricas finales consultadas en terminal,artifacts/evidence/reproduction_run/screenshots/test.png,artifacts/evidence/reproduction_run/screenshots/test.png; terminal/test.typescript
+table,20,Controles ejecutados sobre los resultados finales,,artifacts/metrics/validation_report.json
+figure,21,Cierre real del lanzador completo en el terminal de la reproducción,artifacts/evidence/reproduction_run/screenshots/pipeline_finished.png,artifacts/evidence/reproduction_run/screenshots/pipeline_finished.png; launcher_exit_code.txt
+table,21,Correspondencia entre contenido y evidencia verificable,,artifacts/metrics/section_evidence.csv; report_lineage.csv

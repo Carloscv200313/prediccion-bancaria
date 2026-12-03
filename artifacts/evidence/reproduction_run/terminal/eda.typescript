@@ -1,0 +1,23 @@
+Script started on 2026-12-01 01:05:57-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/eda.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="28"]
++ date -u
+Tue Dec  1 06:05:57 UTC 2026
++ python3 scripts/show_evidence.py eda
+Consulta UTC: 2026-12-01T06:05:57.334582+00:00
+FIGURES_OK 15
+Tablas agregadas Spark:
+box_quantiles.csv 875 bytes
+category_rates.csv 2345 bytes
+class_balance.csv 29 bytes
+correlations.csv 2088 bytes
+descriptives.csv 861 bytes
+histograms.csv 14269 bytes
+train_descriptives.csv 865 bytes
+unknown.csv 267 bytes
+Figuras PNG generadas: 15
+Clase no: 36548
+Clase yes: 4640
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:05:57-05:00 [COMMAND_EXIT_CODE="0"]

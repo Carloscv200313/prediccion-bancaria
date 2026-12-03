@@ -1,0 +1,87 @@
+       UNIVERSIDAD NACIONAL TECNOLÓGICA DE LIMA SUR ​
+
+   FACULTAD DE INGENIERÍA DE SISTEMAS COMPUTACIONALES
+
+        CARRERA PROFESIONAL DE INGENIERÍA DE SISTEMAS
+
+
+
+
+“Predicción de suscripción de depósitos bancarios mediante Machine Learning”
+
+                              Curso: Big Data
+
+                      DIRIGIDO POR EL DOCENTE
+
+                           Myrna Manco Caycho
+
+                 PRESENTADO POR LOS ESTUDIANTES
+
+                       Calderón Vega Carlos Sebastián
+
+                        Carruitero Pablo Ana Daniela
+
+                      Custodio Martinez Alondra Janeth
+
+                      Lopez Rodriguez Jesus Inocencio
+
+                         Lozada Ñaupas Luis David
+
+                             Villa El Salvador
+
+                                   2026
+1.​ Introducción
+
+   Los bancos emplean diversas estrategias para vender sus productos financieros y captar
+   nuevos clientes. Una de las tácticas más usadas es el telemarketing el cual consiste en que
+   los empleados llaman directamente a la gente para ofrecerles cosas como los depósitos a
+   plazo fijo. Sin embargo, no todas las llamadas concluyen en una contratación, por lo que
+   resulta fundamental identificar qué características influyen en la decisión del cliente.
+
+   Por ello, se utilizan como herramientas el análisis de datos y el Machine Learning, que
+   permiten al banco comprender mejor el comportamiento de sus clientes. A partir del
+   análisis de la información histórica, es posible identificar patrones y desarrollar modelos
+   que estiman si una persona tiene probabilidades de aceptar una oferta bancaria.
+
+   El propósito de este trabajo es desarrollar un modelo predictivo que permita identificar la
+   probabilidad de que una persona contrate un depósito bancario mediante técnicas de
+   Machine Learning. Para ello, se utiliza el conjunto de datos Bank Marketing, disponible
+   en el repositorio UCI Machine Learning Repository, el cual contiene información de
+   campañas de marketing telefónico realizadas por una institución bancaria de Portugal.
+
+   Se trabajará específicamente con el archivo bank-additional-full.csv, que cuenta con 41
+   188 registros y 20 variables de entrada: características de los clientes, contactos
+   realizados durante las campañas y algunos indicadores económicos. Asimismo, incluye
+   una variable objetivo denominada “y”, que indica si el cliente acepta o no contratar el
+   depósito.
+
+   Para llevar a cabo el proyecto se propone utilizar herramientas como Docker, Hadoop y
+   Apache Spark, que permitirán organizar el entorno de trabajo, así como almacenar y
+   procesar los datos. Posteriormente, se desarrollarán las etapas de extracción,
+   transformación y carga (ETL), el análisis exploratorio de datos y la preparación de la
+   información para entrenar los modelos de clasificación.
+
+   Finalmente, los modelos se someterán a evaluación y comparación mediante distintas
+   métricas, a fin de determinar cuál presenta el mejor desempeño. Este análisis contribuirá
+   a una mejor comprensión de las campañas bancarias y a fundamentar la toma de
+   decisiones.
+
+
+2.​ Planteamiento del problema
+3.​ Estado del arte
+4.​ Descripción de datos
+5.​ Arquitectura Big Data
+6.​ Modelo conceptual
+7.​ Modelo lógico
+8.​ Modelo físico
+9.​ ETL
+10.​EDA
+11.​Construcción de modelos
+12.​Ajuste de hiperparámetros
+13.​Validación
+14.​Comparación de modelos
+15.​Resultados
+16.​Discusión
+17.​Conclusiones
+18.​Trabajo a futuro
+

@@ -1,0 +1,14 @@
+{
+  "compose.yaml": "04c7e3633477c07890c77ea794527d0fd70716abe714f3ca832046affa1e7a2e",
+  "Dockerfile": "f820da1fe67ddff25b7ad3365376b6de18da7c6c46ba8628e8b1eb4be5512946",
+  "requirements-docker.txt": "825a826f393d9d8ed8976e52dbe8cae54cb7f65c9856d4f45599eb018a0d70e1",
+  "src/common.py": "c03e34d74fc366fac83d628a96341c1e1cca39d98ab78226118b76514c9cc2eb",
+  "src/temporal.py": "7a17d13f1d45a5e1a96c853eab5a29f4d3842cf1711d7e1553d2d326154879d2",
+  "src/train.py": "e09b3a711cd306f00b944ff2e494ef72431164d51b067ed83b468cbbafe3ff80",
+  "src/plot_results.py": "12cba8d7926a2e77c4459daba77e26cd423aa9eb7a7a5d38b77ea74764a98dab",
+  "src/etl_eda.py": "135392fd1e639169e79a2ea3bf94eddc082c08c1625c6ba51964af49c3c868c5",
+  "scripts/build_report.py": "5cf0fa166cdf39147cdb6184f288069c2220636bcc7cda2cc704f145884abacc",
+  "scripts/verify_results.py": "6e4739ad123152e91ac9f935710bd6ab4b7e083cb238357a3a2917f63aa74a34",
+  "scripts/download_data.py": "8bfef156cc33102f0226e388ce9f37b6545274f630a57ad630b99ef31c4591df",
+  "config/experiment.json": "8c260fc661b867d0c9ff8021c8e60337a2ec51959dac98b083a1756fccb8ee2a"
+}

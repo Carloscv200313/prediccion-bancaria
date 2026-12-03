@@ -1,0 +1,22 @@
+Script started on 2026-12-01 01:05:58-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/models.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="28"]
++ date -u
+Tue Dec  1 06:05:58 UTC 2026
++ python3 scripts/show_evidence.py models
+Consulta UTC: 2026-12-01T06:05:58.033571+00:00
+LR features: 62
+LR reload_prediction_count: 8315
+LR fit_seconds: 2.944638967514038
+RF features: 62
+RF reload_prediction_count: 8315
+RF fit_seconds: 3.0426034927368164
+Exclusiones: ['duration', 'campaign', 'y', 'label', 'row_id', 'split', 'fold', 'group_id']
+application_id: app-20261201060244-0001
++ docker compose exec -T namenode hdfs dfs -ls /bank/models
+Found 2 items
+drwxr-xr-x   - root supergroup          0 2026-12-01 06:04 /bank/models/LR
+drwxr-xr-x   - root supergroup          0 2026-12-01 06:04 /bank/models/RF
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:05:59-05:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,6 @@
+NAME                     IMAGE                                             COMMAND                  SERVICE        CREATED          STATUS                    PORTS
+ta-bank-datanode-1       bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8   "/entrypoint.sh /run…"   datanode       23 minutes ago   Up 23 minutes (healthy)   9864/tcp
+ta-bank-namenode-1       bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8   "/entrypoint.sh /run…"   namenode       23 minutes ago   Up 23 minutes (healthy)   127.0.0.1:19870->9870/tcp
+ta-bank-spark-client-1   ta-bank-spark:3.5.1-v1                            "/opt/entrypoint.sh …"   spark-client   13 minutes ago   Up 13 minutes             127.0.0.1:14040->4040/tcp
+ta-bank-spark-master-1   ta-bank-spark:3.5.1-v1                            "/opt/entrypoint.sh …"   spark-master   13 minutes ago   Up 13 minutes (healthy)   127.0.0.1:18080->8080/tcp
+ta-bank-spark-worker-1   ta-bank-spark:3.5.1-v1                            "/opt/entrypoint.sh …"   spark-worker   13 minutes ago   Up 13 minutes             127.0.0.1:18081->8081/tcp

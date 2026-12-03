@@ -1,0 +1,29 @@
+{
+  "etl_eda": {
+    "application_id": "app-20261201041951-0001",
+    "status": "success",
+    "log": "artifacts/logs/etl_eda.log"
+  },
+  "train": {
+    "application_id": "app-20261201042448-0000",
+    "status": "success",
+    "log": "artifacts/logs/train.log"
+  },
+  "temporal": {
+    "application_id": "app-20261201042755-0001",
+    "status": "success",
+    "log": "artifacts/logs/temporal.log"
+  },
+  "verification": "12/12 passed",
+  "hdfs": "HEALTHY, zero under-replicated, corrupt or missing blocks",
+  "execution_note": "La ejecución base se completó por etapas; después se probó el lanzador completo en un proyecto independiente ta-bank-proof, con salida 0 y comparación numérica satisfactoria.",
+  "original_execution_note": "ETL completed via launcher; model stage resumed after installing missing import dependencies; temporal and plotting stages run individually. Final launcher syntax checked; complete final launcher not re-executed as a single command.",
+  "complete_reproduction": {
+    "project": "ta-bank-proof",
+    "exit_status": 0,
+    "comparison": "artifacts/evidence/reproduction_run/comparison.json",
+    "all_checks_passed": true,
+    "maximum_metric_difference": 6.661338147750939e-16,
+    "screenshots": "artifacts/evidence/reproduction_run/screenshots/manifest.json"
+  }
+}

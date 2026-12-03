@@ -1,0 +1,77 @@
+name: ta-bank
+x-spark: &spark
+  build: .
+  image: ta-bank-spark:3.5.1-v1
+  user: "0:0"
+  environment:
+    SPARK_NO_DAEMONIZE: "true"
+    PYSPARK_PYTHON: python3
+  networks: [bank]
+services:
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8@sha256:51ad9293ec52083c5003ef0aaab00c3dd7d6335ddf495cc1257f97a272cab4c0
+    environment:
+      CLUSTER_NAME: ta-bank
+      CORE_CONF_fs_defaultFS: hdfs://namenode:9000
+      HDFS_CONF_dfs_replication: 1
+      HDFS_CONF_dfs_permissions_enabled: "false"
+    ports: ["127.0.0.1:19870:9870"]
+    volumes:
+      - bank-name:/hadoop/dfs/name
+      - ./data/source:/source:ro
+    networks: [bank]
+    healthcheck:
+      test: [CMD-SHELL, "curl -fsS http://localhost:9870/jmx >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8@sha256:ddf6e9ad55af4f73d2ccb6da31d9e3331ffb94d5f046126db4f40aa348d484bf
+    environment:
+      CORE_CONF_fs_defaultFS: hdfs://namenode:9000
+      HDFS_CONF_dfs_replication: 1
+      HDFS_CONF_dfs_permissions_enabled: "false"
+      SERVICE_PRECONDITION: namenode:9870
+    depends_on:
+      namenode: {condition: service_healthy}
+    volumes: ["bank-data:/hadoop/dfs/data"]
+    networks: [bank]
+    healthcheck:
+      test: [CMD-SHELL, "curl -fsS http://localhost:9864/jmx >/dev/null"]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+  spark-master:
+    <<: *spark
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master", "--host", "spark-master"]
+    ports: ["127.0.0.1:18080:8080"]
+    healthcheck:
+      test: [CMD-SHELL, "python3 -c \"import urllib.request;urllib.request.urlopen('http://localhost:8080/json/')\""]
+      interval: 10s
+      timeout: 5s
+      retries: 18
+  spark-worker:
+    <<: *spark
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "--cores", "2", "--memory", "3g", "spark://spark-master:7077"]
+    depends_on:
+      spark-master: {condition: service_healthy}
+    ports: ["127.0.0.1:18081:8081"]
+  spark-client:
+    <<: *spark
+    hostname: spark-client
+    command: ["sleep", "infinity"]
+    working_dir: /workspace
+    volumes:
+      - ./src:/workspace/src:ro
+      - ./artifacts:/workspace/artifacts
+      - ./data:/workspace/data
+      - ./config:/workspace/config:ro
+    ports: ["127.0.0.1:14040:4040"]
+    depends_on:
+      datanode: {condition: service_healthy}
+      spark-master: {condition: service_healthy}
+volumes:
+  bank-name:
+  bank-data:
+networks:
+  bank:

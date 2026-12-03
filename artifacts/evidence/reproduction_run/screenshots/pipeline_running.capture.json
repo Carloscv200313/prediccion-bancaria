@@ -1,0 +1,8 @@
+{
+  "capture": "Actual pixels from task-owned xterm/X11 display",
+  "title": "TA Evidence Pipeline",
+  "window_id": "0x20000c",
+  "display": ":2",
+  "width": 1004,
+  "height": 844
+}

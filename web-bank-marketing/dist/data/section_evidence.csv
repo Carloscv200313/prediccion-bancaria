@@ -1,0 +1,19 @@
+section,evidence,source
+1 Introducción,Contexto de la fuente y alcance del caso,UCI y Moro et al.; referencias
+2 Planteamiento del problema,"Pregunta, objetivos y predicción previa al contacto",Apartado 2; features.json y experiment.json
+3 Estado del arte,Antecedentes y decisiones metodológicas,Tabla 1 y DOI de las referencias
+4 Descripción de datos,"Tabla 2, diccionario y captura de hashes en figura 1",source_manifest.json; source.png
+5 Arquitectura Big Data,"Diagrama, servicios y captura Docker/HDFS en figura 3",compose.yaml; infra_compact.png; hdfs_fsck.txt
+6 Modelo conceptual,Diagrama en figura 4 y código declarativo,docs/models/conceptual.mmd; src/plot_results.py
+7 Modelo lógico,"Esquema real, tipos y campos técnicos",Tabla 5; schema.json; src/etl_eda.py
+8 Modelo físico,"Rutas HDFS, formatos, volúmenes y comandos",Tabla 6; hdfs_files.txt; hdfs_fsck.txt
+9 ETL,"Código, reconciliación y captura ETL en figura 5",quality_report.json; etl_eda.log; etl.png
+10 EDA,"Tablas, gráficos y cierre del programa en figura 11",artifacts/tables; src/plot_results.py; eda.png
+11 Construcción de modelos,"Código, modelos persistidos y recarga en figura 12",model_LR/RF.json; /bank/models; models.png
+12 Ajuste de hiperparámetros,Doce folds y selección congelada en figura 15,cv_folds.csv; cv_results.csv; cv.png
+13 Validación,"Manifiestos, sensibilidad y verificador en figura 16",split_manifest.csv; validation_report.json; temporal_sensitivity.json
+14 Comparación de modelos,"Mismos test, baseline y umbrales fijados",test_metrics.csv; selection_frozen.json
+15 Resultados,"Curvas, matrices y consulta de métricas en figura 20",predictions_LR/RF.csv; test_metrics.csv; test.png
+16 Discusión,Interpretación y amenazas a la validez,Resultados de apartados 13 a 15; tabla 18
+17 Conclusiones,Respuesta a objetivos mediante cifras verificadas,test_metrics.csv; calidad; comparación de reproducción
+18 Trabajo a futuro,Extensiones formuladas como propuestas,Apartados 16 y 18; no se atribuye ejecución a propuestas

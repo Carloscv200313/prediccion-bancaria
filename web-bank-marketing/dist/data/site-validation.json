@@ -1,0 +1,26 @@
+{
+  "passed": 14,
+  "checks": [
+    "18 apartados y 6 capítulos complementarios",
+    "Navegación completa; 21 imágenes y 22 tablas en orden",
+    "Figura ampliable y cierre",
+    "Filtro de evidencias activable",
+    "Cambio de apartado restablece el contenido",
+    "Tasas y denominadores para todas las variables categóricas",
+    "Histogramas de todas las variables sin valores SVG inválidos",
+    "Filtro por clase en distribución",
+    "Métricas y matrices de las cuatro configuraciones reales",
+    "26 puntos de umbral OOF; sin interpolaciones o reentrenamiento",
+    "Búsqueda sin acentos",
+    "Estado de búsqueda sin resultados",
+    "Enlaces locales y descargas existentes",
+    "Word y ZIP sin modificaciones"
+  ],
+  "sections": 18,
+  "images": 21,
+  "tables": 22,
+  "code_or_monospaced_blocks": 15,
+  "environment": "jsdom 26.1.0; comprobación funcional sin motor de renderizado",
+  "visual_review": "Pendiente: el navegador requiere una política de red de la aplicación",
+  "timestamp": "2026-12-03T00:10:21.554Z"
+}

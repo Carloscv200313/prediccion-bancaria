@@ -1,0 +1,28 @@
+{
+  "fitted_parameters": {
+    "bootstrap": true,
+    "cacheNodeIds": false,
+    "checkpointInterval": 10,
+    "featureSubsetStrategy": "auto",
+    "featuresCol": "features_raw",
+    "impurity": "gini",
+    "labelCol": "label",
+    "leafCol": "",
+    "maxBins": 64,
+    "maxDepth": 8,
+    "maxMemoryInMB": 256,
+    "minInfoGain": 0.0,
+    "minInstancesPerNode": 1,
+    "minWeightFractionPerNode": 0.0,
+    "numTrees": 30,
+    "predictionCol": "prediction",
+    "probabilityCol": "probability",
+    "rawPredictionCol": "rawPrediction",
+    "seed": 42,
+    "subsamplingRate": 1.0
+  },
+  "fit_seconds": 3.5050880908966064,
+  "inference_and_evaluation_seconds": 2.833251714706421,
+  "reload_prediction_count": 8315,
+  "features": 62
+}

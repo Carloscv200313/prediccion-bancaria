@@ -1,0 +1,28 @@
+Script started on 2026-12-01 01:05:59-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/cv.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="29"]
++ date -u
+Tue Dec  1 06:05:59 UTC 2026
++ python3 scripts/show_evidence.py cv
+Consulta UTC: 2026-12-01T06:05:59.867880+00:00
+Candidato Fold PR-AUC   ROC-AUC   n_validacion
+LR_0.01   0    0.455513 0.789512    10937
+LR_0.01   1    0.442989 0.785681    11120
+LR_0.01   2    0.443115 0.795082    10816
+LR_0.1    0    0.440756 0.786280    10937
+LR_0.1    1    0.441443 0.786103    11120
+LR_0.1    2    0.429999 0.793528    10816
+RF_5      0    0.454195 0.790445    10937
+RF_5      1    0.451131 0.788084    11120
+RF_5      2    0.444348 0.797806    10816
+RF_8      0    0.461084 0.795206    10937
+RF_8      1    0.460069 0.788482    11120
+RF_8      2    0.461104 0.802753    10816
+Ajustes registrados: 12
+Criterio: mean 3-fold PR-AUC
+Ganador: RF
+LR parametro / umbral: (0.01, 0.2)
+RF parametro / umbral: (8, 0.2)
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:06:00-05:00 [COMMAND_EXIT_CODE="0"]

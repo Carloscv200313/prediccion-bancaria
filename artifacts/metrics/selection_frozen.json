@@ -1,0 +1,65 @@
+{
+  "winner": "RF",
+  "criterion": "mean 3-fold PR-AUC",
+  "models": {
+    "LR": {
+      "candidate": "LR_0.01",
+      "model": "LR",
+      "parameter": 0.01,
+      "pr_auc_mean": 0.44720543606655566,
+      "pr_auc_sd": 0.005874297024470628,
+      "roc_auc_mean": 0.7900917295161726,
+      "seconds": 25.214470386505127,
+      "threshold": 0.2,
+      "oof_f1": 0.4878048780487805
+    },
+    "RF": {
+      "candidate": "RF_8",
+      "model": "RF",
+      "parameter": 8,
+      "pr_auc_mean": 0.4607527126755066,
+      "pr_auc_sd": 0.00048327619873409487,
+      "roc_auc_mean": 0.7954801490361296,
+      "seconds": 12.089826107025146,
+      "threshold": 0.2,
+      "oof_f1": 0.4948821709116876
+    }
+  },
+  "configuration": {
+    "seed": 42,
+    "test_buckets": 2000,
+    "hash_buckets": 10000,
+    "folds": 3,
+    "selection_metric": "areaUnderPR",
+    "class_weights": false,
+    "duration_in_features": false,
+    "campaign_in_features": false,
+    "lr_regParam": [
+      0.01,
+      0.1
+    ],
+    "lr_elasticNetParam": 0.0,
+    "lr_maxIter": 100,
+    "rf_numTrees": 30,
+    "rf_maxDepth": [
+      5,
+      8
+    ],
+    "threshold_objective": "F1 positivo en predicciones fuera de fold",
+    "threshold_grid": [
+      0.05,
+      0.1,
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.35,
+      0.4,
+      0.45,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ]
+  }
+}

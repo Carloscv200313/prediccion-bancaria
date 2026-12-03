@@ -1,0 +1,17 @@
+{
+  "seed":42,
+  "test_buckets":2000,
+  "hash_buckets":10000,
+  "folds":3,
+  "selection_metric":"areaUnderPR",
+  "class_weights":false,
+  "duration_in_features":false,
+  "campaign_in_features":false,
+  "lr_regParam":[0.01,0.1],
+  "lr_elasticNetParam":0.0,
+  "lr_maxIter":100,
+  "rf_numTrees":30,
+  "rf_maxDepth":[5,8],
+  "threshold_objective":"F1 positivo en predicciones fuera de fold",
+  "threshold_grid":[0.05,0.10,0.15,0.20,0.25,0.30,0.35,0.40,0.45,0.50,0.60,0.70,0.80]
+}

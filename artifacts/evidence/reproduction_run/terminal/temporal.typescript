@@ -1,0 +1,20 @@
+Script started on 2026-12-01 01:06:02-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/temporal.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="25"]
++ date -u
+Tue Dec  1 06:06:02 UTC 2026
++ python3 scripts/show_evidence.py temporal
+Consulta UTC: 2026-12-01T06:06:02.213216+00:00
+model: LR fixed regParam 0.1
+threshold: 0.5
+train: 32937
+excluded_train_overlapping_profiles: 13
+test: 8238
+test_yes: 2540
+recall: 0.11377952755905511
+roc_auc: 0.7030158392363126
+pr_auc: 0.49358189462734975
+application_id: app-20261201060440-0002
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:06:02-05:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,48 @@
+{
+  "filas_raw": 41188,
+  "filas_sin_duplicados": 41176,
+  "nulos_por_columna": {
+    "job": 330,
+    "marital": 80,
+    "education": 1730,
+    "housing": 990,
+    "loan": 990,
+    "contact": 0,
+    "month": 0,
+    "day_of_week": 0,
+    "poutcome": 0
+  },
+  "modas_imputadas": {
+    "job": "admin.",
+    "marital": "married",
+    "education": "university.degree",
+    "housing": "yes",
+    "loan": "no",
+    "contact": "cellular",
+    "month": "may",
+    "day_of_week": "thu",
+    "poutcome": "nonexistent"
+  },
+  "outliers_cap": {
+    "age": {
+      "lo": 9.5,
+      "hi": 69.5,
+      "n_outliers": 468
+    },
+    "campaign": {
+      "lo": -2.0,
+      "hi": 6.0,
+      "n_outliers": 2406
+    },
+    "duration": {
+      "lo": -223.5,
+      "hi": 644.5,
+      "n_outliers": 2963
+    }
+  },
+  "filas_final": 41176,
+  "balance_clases": {
+    "no": 36537,
+    "yes": 4639
+  }
+}

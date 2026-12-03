@@ -1,0 +1,22 @@
+Script started on 2026-12-01 01:05:56-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/etl.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="30"]
++ date -u
+Tue Dec  1 06:05:56 UTC 2026
++ python3 scripts/show_evidence.py etl
+Consulta UTC: 2026-12-01T06:05:56.638179+00:00
+raw: 41188
+curated: 41188
+rejected: 0
+removed: 0
+exact_duplicate_excess: 12
+split_group_overlap: 0
+conflicting_predictor_groups: 496
+Nulos por columna: {'age': 0, 'job': 0, 'marital': 0, 'education': 0, 'default': 0, 'housing': 0, 'loan': 0, 'contact': 0, 'month': 0, 'day_of_week': 0, 'duration': 0, 'campaign': 0, 'pdays': 0, 'previous': 0, 'poutcome': 0, 'emp_var_rate': 0, 'cons_price_idx': 0, 'cons_conf_idx': 0, 'euribor3m': 0, 'nr_employed': 0, 'y': 0}
+application_id: app-20261201060208-0000
+master: spark://spark-master:7077
+seconds: 30.971280097961426
+Marca literal del log: ETL_EDA_OK
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:05:57-05:00 [COMMAND_EXIT_CODE="0"]

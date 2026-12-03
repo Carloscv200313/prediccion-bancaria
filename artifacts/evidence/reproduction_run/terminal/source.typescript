@@ -1,0 +1,20 @@
+Script started on 2026-12-01 01:05:52-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/source.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="28"]
++ date -u
+Tue Dec  1 06:05:52 UTC 2026
++ python3 scripts/show_evidence.py source
+Consulta UTC: 2026-12-01T06:05:52.626275+00:00
+url: https://archive.ics.uci.edu/static/public/222/bank+marketing.zip
+retrieved_utc: 2026-12-01T04:14:20.174299+00:00
+official_bytes: 5834924
+rows: 41188
+columns: 21
+separator: ;
+license: CC BY 4.0
+same_parsed_rows_in_order: True
+data/source/bank-additional-full.csv SHA-256: 74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8
+bank-additional-full.csv SHA-256: 0aaedb5064cab322e74b295bffb02300cf18711e1735d2dcdc2fcc0b5324dcbc
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:05:53-05:00 [COMMAND_EXIT_CODE="0"]

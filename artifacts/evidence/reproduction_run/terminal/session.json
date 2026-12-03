@@ -1,0 +1,7 @@
+{
+  "display": ":2",
+  "xvfb_pid": 3915489,
+  "pipeline_terminal_pid": 3915511,
+  "xterm": "/home/carlos-calderon/Escritorio/Personal/BigData/TA/tmp/terminal-tools/root/usr/bin/xterm",
+  "ld_library_path": "/home/carlos-calderon/Escritorio/Personal/BigData/TA/tmp/terminal-tools/root/usr/lib/x86_64-linux-gnu"
+}

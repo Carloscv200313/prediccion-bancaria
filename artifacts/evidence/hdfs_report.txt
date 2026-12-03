@@ -1,0 +1,42 @@
+Configured Capacity: 501809635328 (467.35 GB)
+Present Capacity: 39897174016 (37.16 GB)
+DFS Remaining: 39863721984 (37.13 GB)
+DFS Used: 33452032 (31.90 MB)
+DFS Used%: 0.08%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 172.27.0.5:9866 (ta-bank-datanode-1.ta-bank_bank)
+Hostname: 486dbc8267fa
+Decommission Status : Normal
+Configured Capacity: 501809635328 (467.35 GB)
+DFS Used: 33452032 (31.90 MB)
+Non DFS Used: 436346658816 (406.38 GB)
+DFS Remaining: 39863721984 (37.13 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 7.94%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 1
+Last contact: Tue Dec 01 04:38:11 UTC 2026
+Last Block Report: Tue Dec 01 04:15:02 UTC 2026
+Num of Blocks: 88
+
+

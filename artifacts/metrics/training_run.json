@@ -1,0 +1,11 @@
+{
+  "seconds": 104.2993803024292,
+  "spark_version": "3.5.1",
+  "application_id": "app-20261201042448-0000",
+  "winner_selected_without_test": "RF",
+  "n_train": 32873,
+  "n_test": 8315,
+  "test_positive": 892,
+  "test_negative": 7423,
+  "model_reloaded": true
+}

@@ -1,0 +1,118 @@
+{
+  "created_utc": "2026-12-01T06:07:40.607334+00:00",
+  "capture_method": "Real xterm windows on isolated task-owned Xvfb display, pixel capture via GDK; no redrawn output or generated terminal images.",
+  "captures": [
+    {
+      "phase": "source",
+      "image": "source.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py source"
+      ],
+      "raw_transcript": "terminal/source.typescript",
+      "sha256": "2a4a767485b9917d9df6d2c7a12892e308e8a7f2859d98b2879a20b96763fa42"
+    },
+    {
+      "phase": "infra",
+      "image": "infra.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "docker compose ps --format 'table {{.Service}}\\t{{.State}}\\t{{.Health}}'",
+        "docker compose exec -T namenode hdfs dfsadmin -report | sed -n '1,14p;/Live datanodes/p'",
+        "docker compose exec -T namenode hdfs fsck /bank | sed -n '/Under-replicated blocks/p;/Missing blocks/p;/Corrupt blocks/p;/is HEALTHY/p'"
+      ],
+      "raw_transcript": "terminal/infra.typescript",
+      "sha256": "cbcdac8b840829309aaf4c510f3ba52d97958ba7fdd0e67294b5231e6dd60f94"
+    },
+    {
+      "phase": "etl",
+      "image": "etl.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py etl"
+      ],
+      "raw_transcript": "terminal/etl.typescript",
+      "sha256": "00dd2bce624820188bde107dce32fd4913b79cd9011448f8da51e41fbae9c54a"
+    },
+    {
+      "phase": "eda",
+      "image": "eda.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py eda"
+      ],
+      "raw_transcript": "terminal/eda.typescript",
+      "sha256": "6eefc7860f75cfeb09ce1f29a7d5528096656af61e1ffb7f4620a0bd73fe4975"
+    },
+    {
+      "phase": "models",
+      "image": "models.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py models",
+        "docker compose exec -T namenode hdfs dfs -ls /bank/models"
+      ],
+      "raw_transcript": "terminal/models.typescript",
+      "sha256": "f7fbb6b1f53f6453de46ad1e548e29f569ae5b57c8b43330a5287645ededfaa1"
+    },
+    {
+      "phase": "cv",
+      "image": "cv.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py cv"
+      ],
+      "raw_transcript": "terminal/cv.typescript",
+      "sha256": "e9d5fce18af52301e49b6a0e24a283d542c009feb5a8592357ba23d43b2ec8fb"
+    },
+    {
+      "phase": "validation",
+      "image": "validation.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/verify_results.py"
+      ],
+      "raw_transcript": "terminal/validation.typescript",
+      "sha256": "9aff21001e9b46131e8fe92f9e84585e97b1af33b164a51d0b5775ec8fac2127"
+    },
+    {
+      "phase": "test",
+      "image": "test.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py test"
+      ],
+      "raw_transcript": "terminal/test.typescript",
+      "sha256": "8501e907032bd9deb87ff427aec8597fedb236e644b23af33166899a2f70927b"
+    },
+    {
+      "phase": "temporal",
+      "image": "temporal.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "python3 scripts/show_evidence.py temporal"
+      ],
+      "raw_transcript": "terminal/temporal.typescript",
+      "sha256": "a3d1aaba47ca5167e29baef76cec36001fd117125cdaf7f08df9f8819bf91ce2"
+    },
+    {
+      "phase": "pipeline",
+      "image": "pipeline_finished.png",
+      "type": "real terminal capture of complete launcher finishing",
+      "transcript_source": "workspace/artifacts/logs; launcher_exit_code.txt",
+      "sha256": "448e8906d65fa975733d0e52707f2f392f295ca9f0a1e12ee0ff8c20a2213fd6"
+    },
+    {
+      "phase": "infra_compact",
+      "image": "infra_compact.png",
+      "type": "real terminal window querying generated reproduction artifacts or executing a verification command",
+      "commands": [
+        "docker compose ps --format 'table {{.Service}}\\t{{.State}}\\t{{.Health}}'",
+        "docker compose exec -T namenode hdfs dfsadmin -report | sed -n '/^DFS Used:/p;/Under replicated/p;/Blocks with corrupt/p;/Missing blocks:/p;/Live datanodes/p'",
+        "docker compose exec -T namenode hdfs fsck /bank | sed -n '/Under-replicated blocks/p;/Missing blocks/p;/Corrupt blocks/p;/is HEALTHY/p'"
+      ],
+      "raw_transcript": "terminal/infra_compact.typescript",
+      "sha256": "813e33b8990db4899bbe6c86e01100851d9c5a556935a842dbf8a20881019cb2"
+    }
+  ]
+}

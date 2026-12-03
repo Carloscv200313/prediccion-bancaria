@@ -1,0 +1,83 @@
+name: bigdata-bank
+
+x-spark: &spark
+  build: .
+  image: bigdata-bank-spark:3.5.1
+  user: root
+  networks: [bigdata]
+
+services:
+  namenode:
+    image: bde2020/hadoop-namenode:2.0.0-hadoop3.2.1-java8
+    container_name: namenode
+    environment:
+      - CLUSTER_NAME=bigdata
+    env_file: hadoop.env
+    ports:
+      - "9870:9870"
+      - "9000:9000"
+    volumes:
+      - namenode:/hadoop/dfs/name
+      - ./data:/data:ro
+    networks: [bigdata]
+
+  datanode:
+    image: bde2020/hadoop-datanode:2.0.0-hadoop3.2.1-java8
+    container_name: datanode
+    environment:
+      - SERVICE_PRECONDITION=namenode:9870
+    env_file: hadoop.env
+    depends_on: [namenode]
+    ports:
+      - "9864:9864"
+    volumes:
+      - datanode:/hadoop/dfs/data
+    networks: [bigdata]
+
+  spark-master:
+    <<: *spark
+    container_name: spark-master
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.master.Master
+    environment:
+      - SPARK_MASTER_HOST=spark-master
+    ports:
+      - "8080:8080"
+      - "7077:7077"
+    depends_on: [namenode]
+
+  spark-worker:
+    <<: *spark
+    container_name: spark-worker
+    command: /opt/spark/bin/spark-class org.apache.spark.deploy.worker.Worker spark://spark-master:7077
+    environment:
+      - SPARK_WORKER_CORES=2
+      - SPARK_WORKER_MEMORY=3g
+    ports:
+      - "8081:8081"
+    depends_on: [spark-master, datanode]
+
+  spark-client:
+    <<: *spark
+    container_name: spark-client
+    hostname: spark-client
+    working_dir: /workspace/src
+    command: >
+      jupyter lab --ip=0.0.0.0 --port=8888 --no-browser --allow-root
+      --ServerApp.token='' --ServerApp.password=''
+      --ServerApp.root_dir=/workspace
+    ports:
+      - "8888:8888"
+      - "4040:4040"
+    volumes:
+      - ./src:/workspace/src
+      - ./data:/workspace/data
+      - ./output:/workspace/output
+    depends_on: [spark-master, spark-worker]
+
+volumes:
+  namenode:
+  datanode:
+
+networks:
+  bigdata:
+    name: bigdata

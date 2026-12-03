@@ -1,0 +1,8 @@
+{
+  "seconds": 28.763898849487305,
+  "spark_version": "3.5.1",
+  "master": "spark://spark-master:7077",
+  "application_id": "app-20261201041951-0001",
+  "partitions": 2,
+  "executors": "Map(spark-client:43705 -> (1099746508,1099543928), 172.27.0.6:41269 -> (1099746508,1091606552))"
+}

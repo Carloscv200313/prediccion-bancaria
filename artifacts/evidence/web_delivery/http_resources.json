@@ -1,0 +1,7 @@
+{
+  "http_status": 200,
+  "files_checked": 45,
+  "all_content_lengths_match": true,
+  "server": "Docker Compose / informe-web",
+  "url": "http://127.0.0.1:8088/"
+}

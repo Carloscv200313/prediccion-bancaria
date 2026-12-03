@@ -1,0 +1,35 @@
+{
+  "categorical": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "numeric": [
+    "age",
+    "pdays_value",
+    "previous",
+    "emp_var_rate",
+    "cons_price_idx",
+    "cons_conf_idx",
+    "euribor3m",
+    "nr_employed",
+    "was_previously_contacted"
+  ],
+  "excluded": [
+    "duration",
+    "campaign",
+    "y",
+    "label",
+    "row_id",
+    "split",
+    "fold",
+    "group_id"
+  ]
+}

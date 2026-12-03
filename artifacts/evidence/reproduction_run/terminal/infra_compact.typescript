@@ -1,0 +1,30 @@
+Script started on 2026-12-01 01:07:37-05:00 [COMMAND="bash /home/carlos-calderon/Escritorio/Personal/BigData/TA/artifacts/evidence/reproduction_run/terminal/infra_compact.sh" TERM="xterm" TTY="/dev/pts/14" COLUMNS="100" LINES="34"]
++ date -u
+Tue Dec  1 06:07:37 UTC 2026
++ docker compose ps --format 'table {{.Service}}\t{{.State}}\t{{.Health}}'
+SERVICE        STATE     <no value>
+datanode       running   healthy
+namenode       running   healthy
+spark-client   running   
+spark-master   running   healthy
+spark-worker   running   
++ docker compose exec -T namenode hdfs dfsadmin -report
++ sed -n '/^DFS Used:/p;/Under replicated/p;/Blocks with corrupt/p;/Missing blocks:/p;/Live datanodes/p'
+DFS Used: 32902836 (31.38 MB)
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+Live datanodes (1):
+DFS Used: 32902836 (31.38 MB)
++ docker compose exec -T namenode hdfs fsck /bank
++ sed -n '/Under-replicated blocks/p;/Missing blocks/p;/Corrupt blocks/p;/is HEALTHY/p'
+Connecting to namenode via http://namenode:9870/fsck?ugi=root&path=%2Fbank
+ Under-replicated blocks:	0 (0.0 %)
+ Missing blocks:		0
+ Corrupt blocks:		0
+The filesystem under path '/bank' is HEALTHY
++ finish
++ result=0
++ set +x
+
+Script done on 2026-12-01 01:07:40-05:00 [COMMAND_EXIT_CODE="0"]

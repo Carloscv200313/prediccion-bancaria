@@ -1,0 +1,17 @@
+{
+  "repository": "Carloscv200313/prediccion-bancaria",
+  "branch": "main",
+  "selected_files": 253,
+  "text_entries_scanned_including_archives": 594,
+  "recognized_secret_patterns": [
+    "github_token",
+    "private_key",
+    "aws_access_key"
+  ],
+  "findings": [],
+  "oversized_files": [],
+  "required_paths_present": true,
+  "gitlinks": 0,
+  "sites_history_preserved_locally": true,
+  "note": "Detección de patrones reconocibles; no es una garantía exhaustiva sobre cualquier secreto posible."
+}

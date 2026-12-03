@@ -1,0 +1,324 @@
+Replication 1 set: /bank/curated/contacts/_SUCCESS
+Replication 1 set: /bank/curated/contacts/part-00000-efebff22-ba11-4638-8ce7-85d621c024c0-c000.snappy.parquet
+Replication 1 set: /bank/curated/contacts/part-00001-efebff22-ba11-4638-8ce7-85d621c024c0-c000.snappy.parquet
+Replication 1 set: /bank/exports/metrics/predictions_LR.csv/_SUCCESS
+Replication 1 set: /bank/exports/metrics/predictions_LR.csv/part-00000-32cae2f9-643d-4a35-ab5a-b32f4bb769b1-c000.csv
+Replication 1 set: /bank/exports/metrics/predictions_RF.csv/_SUCCESS
+Replication 1 set: /bank/exports/metrics/predictions_RF.csv/part-00000-3771963d-8570-4915-92e1-7e603135319d-c000.csv
+Replication 1 set: /bank/exports/metrics/predictions_temporal.csv/_SUCCESS
+Replication 1 set: /bank/exports/metrics/predictions_temporal.csv/part-00000-7716232f-481a-431d-a8bc-04ea798ae426-c000.csv
+Replication 1 set: /bank/exports/metrics/split_manifest.csv/_SUCCESS
+Replication 1 set: /bank/exports/metrics/split_manifest.csv/part-00000-fc5d7f5c-6134-4c4e-ae70-1a0fb136ae74-c000.csv
+Replication 1 set: /bank/exports/processed/bank_processed.csv/_SUCCESS
+Replication 1 set: /bank/exports/processed/bank_processed.csv/part-00000-67ff555e-9a3d-4b1e-9343-378e63d02a72-c000.csv
+Replication 1 set: /bank/models/LR/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/data/part-00000-0617a1fa-2e12-4121-8202-312338956f80-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/data/part-00000-6591f02a-5d3e-4763-ac87-1f688ac42f12-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/data/part-00000-7e98f90a-eb3e-46a2-a6c2-b2bbcb42afba-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/03_StringIndexer_91234ceb123a/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/03_StringIndexer_91234ceb123a/data/part-00000-4eeaaadb-27ee-4670-b46f-56ecbe10190d-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/03_StringIndexer_91234ceb123a/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/03_StringIndexer_91234ceb123a/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/04_StringIndexer_7e506b01983c/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/04_StringIndexer_7e506b01983c/data/part-00000-3188dc99-55a6-42bd-ad1c-03aa81ccd5d8-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/04_StringIndexer_7e506b01983c/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/04_StringIndexer_7e506b01983c/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/05_StringIndexer_663827502d7d/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/05_StringIndexer_663827502d7d/data/part-00000-e27a1328-b534-4699-b557-43e8999167d2-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/05_StringIndexer_663827502d7d/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/05_StringIndexer_663827502d7d/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/data/part-00000-15e5f16b-07ba-4031-8420-2e6b51461dee-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/data/part-00000-6d5b77ed-f3ab-4de3-82f5-50187e380eb5-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/data/part-00000-e0ccec87-ccda-484e-8ee0-67daf3df3f1b-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/data/part-00000-8bf93856-191b-4cb9-8d9e-a12f862ed0f9-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/data/part-00000-a6c9b856-4657-4e79-949e-3f4468b6daf3-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/11_VectorAssembler_e531681ae6c2/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/11_VectorAssembler_e531681ae6c2/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/data/part-00000-15047d17-704c-4877-97e3-e970e33f03b7-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/metadata/part-00000
+Replication 1 set: /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/data/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/data/part-00000-ec08e5d2-190e-470d-a6bd-15af9df92a4c-c000.snappy.parquet
+Replication 1 set: /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/metadata/_SUCCESS
+Replication 1 set: /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/metadata/part-00000
+Replication 1 set: /bank/models/RF/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/00_StringIndexer_66195330a268/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/00_StringIndexer_66195330a268/data/part-00000-3c413f9e-cce1-4d15-b371-7206b89a6ffc-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/00_StringIndexer_66195330a268/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/00_StringIndexer_66195330a268/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/01_StringIndexer_a37f51fef804/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/01_StringIndexer_a37f51fef804/data/part-00000-e63c31a0-3f3e-4deb-a90a-99117a1cb6eb-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/01_StringIndexer_a37f51fef804/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/01_StringIndexer_a37f51fef804/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/02_StringIndexer_49c186d92401/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/02_StringIndexer_49c186d92401/data/part-00000-bc7dcb11-d02f-4f69-a6da-bf2764178f63-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/02_StringIndexer_49c186d92401/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/02_StringIndexer_49c186d92401/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/data/part-00000-99feb18d-aa52-45b9-a3b8-1758092bc542-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/data/part-00000-7a791de5-4925-4022-a30b-e2ffe7dc741c-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/data/part-00000-cf39f609-e3a1-4abc-a228-9ce00243c19e-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/data/part-00000-a7100160-46ad-494a-85ba-97d1d1ebbf88-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/data/part-00000-2bcd6bef-2766-4c96-b337-9dad264b321a-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/data/part-00000-121666f5-a3ed-4022-b97b-40896056456b-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/data/part-00000-73ab32a5-bceb-4b39-ab6a-a9fc5d9fd2f0-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/data/part-00000-ae523356-1f40-4b7f-9df2-9d437ebff2b9-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/11_VectorAssembler_1d73c73b3372/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/11_VectorAssembler_1d73c73b3372/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/data/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/data/part-00000-2c8dfeb6-38d0-4041-8e79-da6a230119a3-c000.snappy.parquet
+Replication 1 set: /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/metadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/metadata/part-00000
+Replication 1 set: /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/treesMetadata/_SUCCESS
+Replication 1 set: /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/treesMetadata/part-00000-dfbbbc0f-1cc1-4f46-b782-2f70b980a7bc-c000.snappy.parquet
+Replication 1 set: /bank/raw/bank-additional-full.csv
+Replication 1 set: /bank/rejected/contacts/_SUCCESS
+Replication 1 set: /bank/rejected/contacts/part-00000-0d7947bd-afd2-452b-a3a6-8091c3ff6140-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.01/fold0/_SUCCESS
+Replication 1 set: /bank/validation/LR_0.01/fold0/part-00000-36f22ea5-9c3d-4768-ae81-a30133c1c4ac-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.01/fold0/part-00001-36f22ea5-9c3d-4768-ae81-a30133c1c4ac-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.01/fold1/_SUCCESS
+Replication 1 set: /bank/validation/LR_0.01/fold1/part-00000-371eb979-2910-48e0-88cc-e0910855281a-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.01/fold1/part-00001-371eb979-2910-48e0-88cc-e0910855281a-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.01/fold2/_SUCCESS
+Replication 1 set: /bank/validation/LR_0.01/fold2/part-00000-5be6d8c8-cf94-4182-b374-2189a0baa938-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.01/fold2/part-00001-5be6d8c8-cf94-4182-b374-2189a0baa938-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.1/fold0/_SUCCESS
+Replication 1 set: /bank/validation/LR_0.1/fold0/part-00000-a58bb10a-3ca1-42f6-9796-c38a14f43678-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.1/fold0/part-00001-a58bb10a-3ca1-42f6-9796-c38a14f43678-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.1/fold1/_SUCCESS
+Replication 1 set: /bank/validation/LR_0.1/fold1/part-00000-8e58b756-e5ce-4182-b453-2ea15b40a4d9-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.1/fold1/part-00001-8e58b756-e5ce-4182-b453-2ea15b40a4d9-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.1/fold2/_SUCCESS
+Replication 1 set: /bank/validation/LR_0.1/fold2/part-00000-38267959-e623-4525-b2b4-f87a5218f587-c000.snappy.parquet
+Replication 1 set: /bank/validation/LR_0.1/fold2/part-00001-38267959-e623-4525-b2b4-f87a5218f587-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_5/fold0/_SUCCESS
+Replication 1 set: /bank/validation/RF_5/fold0/part-00000-14122bec-177d-43bb-8bb9-138b02d72692-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_5/fold0/part-00001-14122bec-177d-43bb-8bb9-138b02d72692-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_5/fold1/_SUCCESS
+Replication 1 set: /bank/validation/RF_5/fold1/part-00000-e011ca96-d6f0-4c09-84d8-73641a245de5-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_5/fold1/part-00001-e011ca96-d6f0-4c09-84d8-73641a245de5-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_5/fold2/_SUCCESS
+Replication 1 set: /bank/validation/RF_5/fold2/part-00000-e55fda0d-003b-4c55-b3f3-9cceb76a902f-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_5/fold2/part-00001-e55fda0d-003b-4c55-b3f3-9cceb76a902f-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_8/fold0/_SUCCESS
+Replication 1 set: /bank/validation/RF_8/fold0/part-00000-ce25aa39-4d16-4f2e-bc01-74255ae413fc-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_8/fold0/part-00001-ce25aa39-4d16-4f2e-bc01-74255ae413fc-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_8/fold1/_SUCCESS
+Replication 1 set: /bank/validation/RF_8/fold1/part-00000-c3f14fc6-636a-476c-b4f4-53f615774c74-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_8/fold1/part-00001-c3f14fc6-636a-476c-b4f4-53f615774c74-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_8/fold2/_SUCCESS
+Replication 1 set: /bank/validation/RF_8/fold2/part-00000-31c1930f-87f8-46e9-b61e-6c759ec12250-c000.snappy.parquet
+Replication 1 set: /bank/validation/RF_8/fold2/part-00001-31c1930f-87f8-46e9-b61e-6c759ec12250-c000.snappy.parquet
+Waiting for /bank/curated/contacts/_SUCCESS ... done
+Waiting for /bank/curated/contacts/part-00000-efebff22-ba11-4638-8ce7-85d621c024c0-c000.snappy.parquet ... done
+Waiting for /bank/curated/contacts/part-00001-efebff22-ba11-4638-8ce7-85d621c024c0-c000.snappy.parquet ... done
+Waiting for /bank/exports/metrics/predictions_LR.csv/_SUCCESS ... done
+Waiting for /bank/exports/metrics/predictions_LR.csv/part-00000-32cae2f9-643d-4a35-ab5a-b32f4bb769b1-c000.csv ... done
+Waiting for /bank/exports/metrics/predictions_RF.csv/_SUCCESS ... done
+Waiting for /bank/exports/metrics/predictions_RF.csv/part-00000-3771963d-8570-4915-92e1-7e603135319d-c000.csv ... done
+Waiting for /bank/exports/metrics/predictions_temporal.csv/_SUCCESS ... done
+Waiting for /bank/exports/metrics/predictions_temporal.csv/part-00000-7716232f-481a-431d-a8bc-04ea798ae426-c000.csv ... done
+Waiting for /bank/exports/metrics/split_manifest.csv/_SUCCESS ... done
+Waiting for /bank/exports/metrics/split_manifest.csv/part-00000-fc5d7f5c-6134-4c4e-ae70-1a0fb136ae74-c000.csv ... done
+Waiting for /bank/exports/processed/bank_processed.csv/_SUCCESS ... done
+Waiting for /bank/exports/processed/bank_processed.csv/part-00000-67ff555e-9a3d-4b1e-9343-378e63d02a72-c000.csv ... done
+Waiting for /bank/models/LR/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/data/part-00000-0617a1fa-2e12-4121-8202-312338956f80-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/00_StringIndexer_ac88ad35d092/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/data/part-00000-6591f02a-5d3e-4763-ac87-1f688ac42f12-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/01_StringIndexer_fd6c25196c9e/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/data/part-00000-7e98f90a-eb3e-46a2-a6c2-b2bbcb42afba-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/02_StringIndexer_7a6b8506b636/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/03_StringIndexer_91234ceb123a/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/03_StringIndexer_91234ceb123a/data/part-00000-4eeaaadb-27ee-4670-b46f-56ecbe10190d-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/03_StringIndexer_91234ceb123a/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/03_StringIndexer_91234ceb123a/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/04_StringIndexer_7e506b01983c/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/04_StringIndexer_7e506b01983c/data/part-00000-3188dc99-55a6-42bd-ad1c-03aa81ccd5d8-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/04_StringIndexer_7e506b01983c/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/04_StringIndexer_7e506b01983c/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/05_StringIndexer_663827502d7d/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/05_StringIndexer_663827502d7d/data/part-00000-e27a1328-b534-4699-b557-43e8999167d2-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/05_StringIndexer_663827502d7d/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/05_StringIndexer_663827502d7d/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/data/part-00000-15e5f16b-07ba-4031-8420-2e6b51461dee-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/06_StringIndexer_cb471619ac0f/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/data/part-00000-6d5b77ed-f3ab-4de3-82f5-50187e380eb5-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/07_StringIndexer_4f96d6d61e81/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/data/part-00000-e0ccec87-ccda-484e-8ee0-67daf3df3f1b-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/08_StringIndexer_ab98a6f62c0b/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/data/part-00000-8bf93856-191b-4cb9-8d9e-a12f862ed0f9-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/09_StringIndexer_91d59619ca2b/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/data/part-00000-a6c9b856-4657-4e79-949e-3f4468b6daf3-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/10_OneHotEncoder_b38cff5e4538/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/11_VectorAssembler_e531681ae6c2/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/11_VectorAssembler_e531681ae6c2/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/data/part-00000-15047d17-704c-4877-97e3-e970e33f03b7-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/12_StandardScaler_6524b6c8bd8d/metadata/part-00000 ... done
+Waiting for /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/data/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/data/part-00000-ec08e5d2-190e-470d-a6bd-15af9df92a4c-c000.snappy.parquet ... done
+Waiting for /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/metadata/_SUCCESS ... done
+Waiting for /bank/models/LR/stages/13_LogisticRegression_377b004eed4e/metadata/part-00000 ... done
+Waiting for /bank/models/RF/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/00_StringIndexer_66195330a268/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/00_StringIndexer_66195330a268/data/part-00000-3c413f9e-cce1-4d15-b371-7206b89a6ffc-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/00_StringIndexer_66195330a268/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/00_StringIndexer_66195330a268/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/01_StringIndexer_a37f51fef804/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/01_StringIndexer_a37f51fef804/data/part-00000-e63c31a0-3f3e-4deb-a90a-99117a1cb6eb-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/01_StringIndexer_a37f51fef804/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/01_StringIndexer_a37f51fef804/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/02_StringIndexer_49c186d92401/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/02_StringIndexer_49c186d92401/data/part-00000-bc7dcb11-d02f-4f69-a6da-bf2764178f63-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/02_StringIndexer_49c186d92401/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/02_StringIndexer_49c186d92401/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/data/part-00000-99feb18d-aa52-45b9-a3b8-1758092bc542-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/03_StringIndexer_a2276cf1ffb0/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/data/part-00000-7a791de5-4925-4022-a30b-e2ffe7dc741c-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/04_StringIndexer_59744e81d0a4/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/data/part-00000-cf39f609-e3a1-4abc-a228-9ce00243c19e-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/05_StringIndexer_9c245a93bda7/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/data/part-00000-a7100160-46ad-494a-85ba-97d1d1ebbf88-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/06_StringIndexer_5f6e42d610ac/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/data/part-00000-2bcd6bef-2766-4c96-b337-9dad264b321a-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/07_StringIndexer_17657b1ec1c4/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/data/part-00000-121666f5-a3ed-4022-b97b-40896056456b-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/08_StringIndexer_b0ff75233ce6/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/data/part-00000-73ab32a5-bceb-4b39-ab6a-a9fc5d9fd2f0-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/09_StringIndexer_f271423cfaa6/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/data/part-00000-ae523356-1f40-4b7f-9df2-9d437ebff2b9-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/10_OneHotEncoder_8a604ed28c27/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/11_VectorAssembler_1d73c73b3372/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/11_VectorAssembler_1d73c73b3372/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/data/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/data/part-00000-2c8dfeb6-38d0-4041-8e79-da6a230119a3-c000.snappy.parquet ... done
+Waiting for /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/metadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/metadata/part-00000 ... done
+Waiting for /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/treesMetadata/_SUCCESS ... done
+Waiting for /bank/models/RF/stages/12_RandomForestClassifier_ce614645ae2c/treesMetadata/part-00000-dfbbbc0f-1cc1-4f46-b782-2f70b980a7bc-c000.snappy.parquet ... done
+Waiting for /bank/raw/bank-additional-full.csv ... done
+Waiting for /bank/rejected/contacts/_SUCCESS ... done
+Waiting for /bank/rejected/contacts/part-00000-0d7947bd-afd2-452b-a3a6-8091c3ff6140-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.01/fold0/_SUCCESS ... done
+Waiting for /bank/validation/LR_0.01/fold0/part-00000-36f22ea5-9c3d-4768-ae81-a30133c1c4ac-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.01/fold0/part-00001-36f22ea5-9c3d-4768-ae81-a30133c1c4ac-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.01/fold1/_SUCCESS ... done
+Waiting for /bank/validation/LR_0.01/fold1/part-00000-371eb979-2910-48e0-88cc-e0910855281a-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.01/fold1/part-00001-371eb979-2910-48e0-88cc-e0910855281a-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.01/fold2/_SUCCESS ... done
+Waiting for /bank/validation/LR_0.01/fold2/part-00000-5be6d8c8-cf94-4182-b374-2189a0baa938-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.01/fold2/part-00001-5be6d8c8-cf94-4182-b374-2189a0baa938-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.1/fold0/_SUCCESS ... done
+Waiting for /bank/validation/LR_0.1/fold0/part-00000-a58bb10a-3ca1-42f6-9796-c38a14f43678-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.1/fold0/part-00001-a58bb10a-3ca1-42f6-9796-c38a14f43678-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.1/fold1/_SUCCESS ... done
+Waiting for /bank/validation/LR_0.1/fold1/part-00000-8e58b756-e5ce-4182-b453-2ea15b40a4d9-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.1/fold1/part-00001-8e58b756-e5ce-4182-b453-2ea15b40a4d9-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.1/fold2/_SUCCESS ... done
+Waiting for /bank/validation/LR_0.1/fold2/part-00000-38267959-e623-4525-b2b4-f87a5218f587-c000.snappy.parquet ... done
+Waiting for /bank/validation/LR_0.1/fold2/part-00001-38267959-e623-4525-b2b4-f87a5218f587-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_5/fold0/_SUCCESS ... done
+Waiting for /bank/validation/RF_5/fold0/part-00000-14122bec-177d-43bb-8bb9-138b02d72692-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_5/fold0/part-00001-14122bec-177d-43bb-8bb9-138b02d72692-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_5/fold1/_SUCCESS ... done
+Waiting for /bank/validation/RF_5/fold1/part-00000-e011ca96-d6f0-4c09-84d8-73641a245de5-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_5/fold1/part-00001-e011ca96-d6f0-4c09-84d8-73641a245de5-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_5/fold2/_SUCCESS ... done
+Waiting for /bank/validation/RF_5/fold2/part-00000-e55fda0d-003b-4c55-b3f3-9cceb76a902f-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_5/fold2/part-00001-e55fda0d-003b-4c55-b3f3-9cceb76a902f-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_8/fold0/_SUCCESS ... done
+Waiting for /bank/validation/RF_8/fold0/part-00000-ce25aa39-4d16-4f2e-bc01-74255ae413fc-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_8/fold0/part-00001-ce25aa39-4d16-4f2e-bc01-74255ae413fc-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_8/fold1/_SUCCESS ... done
+Waiting for /bank/validation/RF_8/fold1/part-00000-c3f14fc6-636a-476c-b4f4-53f615774c74-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_8/fold1/part-00001-c3f14fc6-636a-476c-b4f4-53f615774c74-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_8/fold2/_SUCCESS ... done
+Waiting for /bank/validation/RF_8/fold2/part-00000-31c1930f-87f8-46e9-b61e-6c759ec12250-c000.snappy.parquet ... done
+Waiting for /bank/validation/RF_8/fold2/part-00001-31c1930f-87f8-46e9-b61e-6c759ec12250-c000.snappy.parquet ... done

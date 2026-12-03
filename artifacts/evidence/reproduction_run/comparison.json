@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "complete_launcher_exit_zero": true,
+    "independent_verifier_passed": true,
+    "same_source_content": true,
+    "same_quality_counts": true,
+    "same_splits": true,
+    "same_confusion_matrices": true,
+    "same_test_metrics_within_1e_9": true,
+    "same_winner": true,
+    "same_selected_parameters_thresholds": true,
+    "twelve_cv_fits": true,
+    "same_temporal_confusion": true,
+    "hdfs_healthy": true
+  },
+  "all_passed": true,
+  "maximum_metric_difference": 6.661338147750939e-16,
+  "tolerance": 1e-09,
+  "verified_utc": "2026-12-01T06:07:36.911360+00:00",
+  "project": "ta-bank-proof",
+  "note": "Original results remain the report source. Captures show this separately identified complete reproduction; runtimes and application IDs differ."
+}

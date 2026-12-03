@@ -1,5 +1,7 @@
 # Trabajo Aplicativo de Big Data — Bank Marketing
 
+**[Abrir el informe web interactivo](https://carloscv200313.github.io/prediccion-bancaria/)**
+
 Informe principal: `output/Informe_Big_Data_Bank_Marketing.docx`.
 
 Repositorio: https://github.com/Carloscv200313/prediccion-bancaria. Para obtener el proyecto:

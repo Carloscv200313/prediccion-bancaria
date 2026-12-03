@@ -86,3 +86,9 @@ Ver `docs/AUDITORIA_APORTE.md` para evidencias, riesgos y siguientes etapas.
 - Se prepara un repositorio Git en la raíz para el código académico, Docker, documentación, informe, evidencias y portal. El historial Git independiente del portal para Sites se conserva localmente; el padre incorpora sus archivos normales, sin crear un submódulo dependiente de Sites.
 - Se amplía `.gitignore` para excluir temporales, dependencias, secretos locales, modelos y copias derivadas de datos y entregables. Se conserva el CSV original recibido, requerido por el verificador de procedencia; no se modifican sus bytes. Las copias originales del aporte siguen en disco.
 - No se reentrenan modelos por publicar archivos. Se comprueban la selección de archivos, ausencia de secretos reconocibles, ausencia de archivos superiores a 100 MiB y coherencia de la configuración Compose. Las comprobaciones analíticas y funcionales previas permanecen documentadas.
+
+## 2026-12-02 — Entrada de GitHub Pages
+
+- El usuario informa que Pages muestra el README. La API confirma publicación desde `main` y `/`, con construcción legacy; no existía `index.html` en la raíz. El portal en `/web-bank-marketing/dist/` ya respondía HTTP 200 y contenía el título correcto.
+- Se añade `index.html` en la raíz con redirección relativa y enlace de respaldo al portal existente. Se añade `.nojekyll` para servir los archivos estáticos directamente. Se conserva la configuración de Pages y el contenido del informe; no se duplican los assets ni se requiere un workflow adicional.
+- Se incorpora el enlace de Pages al inicio del README. La comprobación del despliegue debe confirmar el nuevo índice, el HTML del portal y los assets con HTTP 200. La revisión se realiza por HTTP, sin afirmar pruebas visuales de navegador.
